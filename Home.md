@@ -5,7 +5,7 @@ It's created by using [GitHub Importer](https://docs.github.com/en/migrations/im
 
 Fortanix creates this fork repo for maintaining patch version of Ubuntu Linux Kernel to meet our use case of SGX.
 
-## Merge flow
+## Workflow
 
 All upstream branches are not working branches:
 - Code change from Fortanix won't be added to these branches.
